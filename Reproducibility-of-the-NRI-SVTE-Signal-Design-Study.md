@@ -37,25 +37,25 @@ Signal visualization videos are available on youtube at this [link](https://yout
 
 ## <a name=AnnotationScheme>Annotation Scheme</a>
 
-Annotation scheme utilized to evaluate the correctess of the answers to the question: 
+Annotation scheme utilized to evaluate the correctness of the answers to the question: 
 > What capability of the robot do you think is visualized in the videos above?
 
 ### Audio Localization: 
 *Correct Response Criteria*:
 - Robot can detect sound, AND tell where that sound is coming from
-- Ex: “To detect where sound comes from.”
+- Ex: “To detect where the sound comes from.”
 *Incorrect Responses*:
-- Only stating that robot can hear sound
+- Only stating that robot can hear a sound
 - Robot can hear sound from any direction: this answer sounds correct, but does not specify that the robot can determine where the sound is coming from
-- Ex: “It detects sound from 360 degrees?”
+- Ex: “It detects a sound from 360 degrees?”
 
 ### Natural Language Understanding
 *Correct Response Criteria*:
 - Understanding/categorizing/interpreting human speech
 *Incorrect Responses*:
-- Talk/speak to human
-- Comparing the robot to another conversational agent (e.g. “alexa”) without elaborating
-- Ex: “An alexa-type robot”
+- Talk/speak to the human
+- Comparing the robot to another conversational agent (e.g. “Alexa”) without elaborating
+- Ex: “An Alexa-type robot”
 - Mentions of “sensing” or “hearing” a voice without specifically mentioning understanding
 
 ### Camera: 
@@ -82,7 +82,7 @@ One of the following:
 - Object detection/ sensing objects
 - Avoiding collision
 - Depth perception
-- Other related depth sensing: Sonar, radar, etc…
+- Another related depth sensing: Sonar, radar, etc…
 
 *Incorrect Responses*:
 - “Seeing” the environment, unless it specifically mentions avoiding obstacles
@@ -94,12 +94,12 @@ One of the following:
 *Correct Response Criteria*:
 One of the following:
 - Robot can follow/plan a path
-- Robot goes through waypoints to get to destination
-- Navigating in environment
+- Robot goes through waypoints to get to the destination
+- Navigating in the environment
 - Mentions movement with start and goal locations
 - Ex: ability to move from room to room 
 *Incorrect Responses*:
 - Anything about the robot deliberately not following the path
-- Anything about the “Remembering” it’s steps or having any knowledge of the past
+- Anything about the “Remembering” its steps or having any knowledge of the past
 - Mentions of motion without directly stating that it follows the path
 - EX: The movement capability of the robot.
