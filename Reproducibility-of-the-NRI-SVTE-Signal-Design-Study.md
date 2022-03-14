@@ -33,7 +33,7 @@ To reproduce the study follow the [instructions](https://www.qualtrics.com/suppo
 
 ## <a name=Videos>Signal Visualization Videos</a>
 
-Signal visualization videos are available on youtube at this [link](https://www.youtube.com/channel/UCWm8p0-0aYYnvEBvP6cHOKQ).
+Signal visualization videos are available on youtube at this [link](https://youtu.be/Xw2_kHyN-xA).
 
 ## <a name=AnnotationScheme>Annotation Scheme</a>
 
