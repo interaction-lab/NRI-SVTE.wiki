@@ -5,6 +5,14 @@
 - [Signal Visualization Videos](#Videos)
 - [Annotation scheme](#AnnotationScheme)
 
+
+## Citation Diversity Statement
+[[Originating Editorial](https://link.springer.com/article/10.1007/s10439-021-02739-6)] Recent work in several fields of science has identified a bias in citation practices such that papers from women and other minority scholars are undercited relative to the number of papers in the field. We recognize this bias and have worked diligently to ensure that we are referencing appropriate papers with fair gender and racial author inclusion.
+
+Here, we sought to proactively consider choosing references that reflect the diversity of the field in thought, form of contribution, gender, race, ethnicity, and other factors. First, we obtained the predicted gender of the first and last author of each reference by using databases that store the probability of a first name being carried by a woman. By this measure (and excluding self-citations to the first and last authors of our current paper), our references contain X% woman(first)/woman(last), Y% man/woman, Z% woman/man, and A% man/man. This method is limited in that a) names, pronouns, and social media profiles used to construct the databases may not, in every case, be indicative of gender identity and b) it cannot account for intersex, non-binary, or transgender people.
+
+We look forward to future work that could help us to better understand how to support equitable practices in science.
+
 ## <a name=MTurk>Study details</a>
 
 ### Recruitment 
@@ -103,3 +111,4 @@ One of the following:
 - Anything about the “Remembering” its steps or having any knowledge of the past
 - Mentions of motion without directly stating that it follows the path
 - EX: The movement capability of the robot.
+
